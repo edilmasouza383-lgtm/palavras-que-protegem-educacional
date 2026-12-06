@@ -70,13 +70,18 @@ Os direitos de terceiros, as logomarcas e as gravações de voz não estão abra
 
 ## Arquivos do aplicativo
 
-O repositório disponibiliza três formatos para consulta e utilização do produto educacional:
+O repositório disponibiliza três formatos para consulta e utilização do produto educacional Palavras que Protegem:
 
-- index.html: versão final compilada em HTML autônomo.
-- Palavras_que_Protegem_versão final.zip: pacote da versão final do aplicativo, destinado à execução e à hospedagem.
-- Palavras_que_Protegem_Codigo_Pedagogico_Versao_Anterior.zip: recorte do código pedagógico editável de uma versão anterior, sem os arquivos administrativos.
+- [index.html](index.html): versão final compilada em HTML autônomo.
+
+- [Palavras que Protegem – Versão Final (ZIP)](Palavras_que_Protegem_vers%C3%A3o%20final.zip): pacote da versão final do aplicativo, destinado à execução e à hospedagem.
+
+- [Palavras que Protegem – Código Pedagógico da Versão Anterior (ZIP)](Palavras_que_Protegem_Codigo_Pedagogico_Versao_Anterior.zip): recorte do código pedagógico editável de uma versão anterior, sem os arquivos administrativos.
 
 O código pedagógico da versão anterior é disponibilizado para consulta e estudo do processo de desenvolvimento, não correspondendo integralmente à versão final nem constituindo um aplicativo executável de forma independente.
+
+A utilização, a adaptação e a redistribuição dos arquivos devem respeitar os direitos autorais, os termos de utilização e as licenças dos componentes de terceiros.
+
 
 ## Agradecimentos
 
