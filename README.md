@@ -65,11 +65,16 @@ Os materiais pedagógicos autorais estão sujeitos à licença Creative Commons 
 
 Os direitos de terceiros, as logomarcas e as gravações de voz não estão abrangidos automaticamente por essa licença.
 
+
 ## Sobre este repositório
 
-Este repositório destina-se à disponibilização da documentação do produto educacional e do endereço de acesso ao aplicativo.
+Este repositório reúne a documentação pedagógica e técnica, os termos de utilização e a versão final do aplicativo Palavras que Protegem.
 
-O código do aplicativo não integra este repositório.
+O arquivo [index.html](index.html) corresponde à versão compilada em HTML autônomo, com os recursos incorporados necessários à execução do aplicativo.
+
+Essa versão não corresponde ao conjunto original de arquivos de desenvolvimento separados.
+
+A utilização e a redistribuição devem respeitar os termos autorais e as licenças dos componentes de terceiros.
 
 ## Agradecimentos
 
