@@ -68,13 +68,15 @@ Os direitos de terceiros, as logomarcas e as gravações de voz não estão abra
 
 ## Sobre este repositório
 
-Este repositório reúne a documentação pedagógica e técnica, os termos de utilização e a versão final do aplicativo Palavras que Protegem.
+## Arquivos do aplicativo
 
-O arquivo [index.html](index.html) corresponde à versão compilada em HTML autônomo, com os recursos incorporados necessários à execução do aplicativo.
+O repositório disponibiliza três formatos para consulta e utilização do produto educacional:
 
-Essa versão não corresponde ao conjunto original de arquivos de desenvolvimento separados.
+- index.html: versão final compilada em HTML autônomo.
+- Palavras_que_Protegem_versão final.zip: pacote da versão final do aplicativo, destinado à execução e à hospedagem.
+- Palavras_que_Protegem_Codigo_Pedagogico_Versao_Anterior.zip: recorte do código pedagógico editável de uma versão anterior, sem os arquivos administrativos.
 
-A utilização e a redistribuição devem respeitar os termos autorais e as licenças dos componentes de terceiros.
+O código pedagógico da versão anterior é disponibilizado para consulta e estudo do processo de desenvolvimento, não correspondendo integralmente à versão final nem constituindo um aplicativo executável de forma independente.
 
 ## Agradecimentos
 
